@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "bash",
+      "grep",
+      "glob"
+    ],
+    "deny": [
+      "**/node_modules/**",
+      "**/venv/**",
+      "**/env/**",
+      "**/.git/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/*.log",
+      "**/secrets.json",
+      "**/.env"
+    ]
+  },
+  "environment": {
+    "NODE_ENV": "development"
+  }
+}

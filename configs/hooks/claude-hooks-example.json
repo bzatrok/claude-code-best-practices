@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "pre-tool-use": {
+      "bash": "echo 'About to run bash command: $CLAUDE_TOOL_ARGS'"
+    },
+    "post-tool-use": {
+      "bash": "echo 'Completed bash command with exit code: $CLAUDE_TOOL_EXIT_CODE'"
+    },
+    "user-prompt-submit": {
+      "command": "echo 'User submitted prompt: $CLAUDE_USER_PROMPT'"
+    }
+  },
+  "description": "Example Claude Code hooks configuration. Add this to your .claude/settings.json or ~/.claude/settings.json",
+  "usage": "Copy the 'hooks' object into your Claude Code settings file to enable command logging and monitoring."
+}

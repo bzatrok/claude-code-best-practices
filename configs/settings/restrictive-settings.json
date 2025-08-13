@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "read",
+      "grep",
+      "glob"
+    ],
+    "deny": [
+      "write",
+      "edit",
+      "bash",
+      "**/node_modules/**",
+      "**/venv/**",
+      "**/env/**",
+      "**/.git/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/*.log",
+      "**/secrets.json",
+      "**/.env",
+      "**/package-lock.json",
+      "**/yarn.lock",
+      "**/requirements.txt"
+    ]
+  },
+  "description": "Restrictive settings for read-only access - useful for code review or analysis tasks"
+}

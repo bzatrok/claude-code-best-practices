@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "read",
+      "write",
+      "edit",
+      "bash",
+      "grep",
+      "glob",
+      "webfetch",
+      "websearch"
+    ],
+    "deny": [
+      "**/node_modules/**",
+      "**/venv/**",
+      "**/env/**",
+      "**/.git/**",
+      "**/dist/**",
+      "**/build/**",
+      "**/*.log",
+      "**/secrets.json",
+      "**/.env.production",
+      "**/production.json"
+    ]
+  },
+  "environment": {
+    "NODE_ENV": "development",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "hooks": {
+    "pre-tool-use": {
+      "bash": "echo 'Running command: $CLAUDE_TOOL_ARGS' >> .claude/command-log.txt"
+    }
+  },
+  "description": "Development-focused settings with full access and command logging"
+}
